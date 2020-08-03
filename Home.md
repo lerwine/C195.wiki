@@ -27,7 +27,7 @@ Use the **"Customers"** menu dropdown to open a [customer listing](#onCustomerLi
 ## Appointment Reporting
 
 From the **"Reports"** menu dropdown, select [Types by Month](#onTypesByMonthaAction)
-to see a bar chart showing the number of appointments for each apointment type in a given month. Use the [Consultant Schedule](#onConsultantScheduleaAction)
+to see a bar chart showing the number of appointments for each appointment type in a given month. Use the [Consultant Schedule](#onConsultantScheduleaAction)
 to see appointment schedule reports for each consultant. The [Appointments by Region](#onByRegionaAction)
 menu option allows you to generate a pie chart of the customer nationalities for appointments in a given time period.
 
