@@ -1,17 +1,3 @@
-# Upcoming Appointments
-
-Loading data. Please wait...
-
-## Upcoming Appointment Counts
-
-- **Today:** 0
-- **Today:** 0
-- **This Week:** 0
-- **This Week:** 0
-- **Next Month:** 0
-- **Next Month:** 0
-- Refresh
-
 # Common Tasks
 
 ## Viewing Appointments
